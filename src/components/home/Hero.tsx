@@ -19,7 +19,7 @@ export function Hero() {
           Agentic AI for HR
         </h1>
         <p className="mx-auto mt-4 max-w-2xl text-lg text-zinc-600 dark:text-zinc-400">
-          People Fabrix is an agentic AI platform for HR that gives employees, managers, and HR teams a conversational assistant to answer policy questions from your organization's handbook, update HR records with human confirmation, and analyze workforce data using plain English.
+          People Fabrix is an agentic AI platform for HR that gives employees, managers, and HR teams a conversational assistant to answer policy questions from your organization&apos;s handbook, update HR records with human confirmation, and analyze workforce data using plain English.
         </p>
         <p className="mx-auto mt-4 max-w-2xl text-lg text-zinc-600 dark:text-zinc-400">
           Less time searching for answers and building reports — more time on
