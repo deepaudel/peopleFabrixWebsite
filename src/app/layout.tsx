@@ -22,10 +22,10 @@ const defaultTitle = "People Fabrix — Agentic AI for HR";
 const defaultDescription =
   "People Fabrix is agentic AI for HR — AI HR agents that answer policy questions, update records with human confirmation, and turn data into instant answers.";
 const defaultOgImage = {
-  url: "/screenshots/og-image.png",
+  url: "/screenshots/og-image-2026-11.png",
   width: 1280,
   height: 720,
-  alt: "People Fabrix answering an HR policy question with a citation to the company handbook",
+  alt: "People Fabrix preparing a manager for a 1:1 with a summary of the team member's PTO, training, and last performance review",
 };
 
 const jsonLd = [

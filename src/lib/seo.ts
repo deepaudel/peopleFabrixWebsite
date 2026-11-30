@@ -3,10 +3,10 @@ import type { Metadata } from "next";
 export const siteUrl = "https://peoplefabrix.com";
 
 const defaultOgImage = {
-  url: "/screenshots/og-image.png",
+  url: "/screenshots/og-image-2026-11.png",
   width: 1280,
   height: 720,
-  alt: "People Fabrix answering an HR policy question with a citation to the company handbook",
+  alt: "People Fabrix preparing a manager for a 1:1 with a summary of the team member's PTO, training, and last performance review",
 };
 
 /**
